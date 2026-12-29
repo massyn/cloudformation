@@ -138,7 +138,7 @@
             "Properties": {
                 "DBName": { "Ref": "DBName" },
                 "Engine": "postgres",
-                "EngineVersion": "17",
+                "EngineVersion": "18",
                 "DBInstanceClass": { "Ref": "DBInstanceClass" },
                 "AllocatedStorage": { "Ref": "DBSize" },
                 "StorageType": "gp3",
